@@ -70,3 +70,7 @@ tree.preprint()                    # 4 2 1 3 6 5 7
 ## Authors
 
 Built by **Eduard Rednic** and **Oleksandr Yakovlev** for the *Data Structures and Algorithms* course at Turku University of Applied Sciences, autumn 2025.
+
+## Licence
+
+Copyright 2025-2026 Eduard Rednic and Oleksandr Yakovlev. **All rights reserved.** You are welcome to read and run the code to learn from it, but please don't copy it or hand it in as your own. See [LICENSE](LICENSE).
