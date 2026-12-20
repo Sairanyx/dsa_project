@@ -6,6 +6,17 @@ The classic data structures and algorithms written in plain Python, then timed t
 
 Everything is explained and demonstrated in one notebook: [notebook/Demo_file.ipynb](notebook/Demo_file.ipynb). GitHub shows it with all the results, so there is nothing to install just to read it.
 
+## Contributors
+
+Built for the *Data Structures and Algorithms* course at Turku University of Applied Sciences, autumn 2025.
+
+<table>
+  <tr>
+    <td align="center" width="260"><a href="https://github.com/Sairanyx"><img src="https://github.com/Sairanyx.png?size=200" width="100" alt="Eduard Rednic"><br><b>Eduard Rednic</b></a><br>AVL tree, binary tree, list, most of the notebook</td>
+    <td align="center" width="260"><a href="https://github.com/yasashagit"><img src="https://github.com/yasashagit.png?size=200" width="100" alt="Oleksandr Yakovlev"><br><b>Oleksandr Yakovlev</b></a><br>Sorting and searching, hash table, binary search tree, linked list, stack, queue, array</td>
+  </tr>
+</table>
+
 ## What's inside
 
 | Structure | Highlights | Code |
@@ -66,10 +77,6 @@ for n in [1, 2, 3, 4, 5, 6, 7]:
     tree.insert(n)
 tree.preprint()                    # 4 2 1 3 6 5 7
 ```
-
-## Authors
-
-Built by **Eduard Rednic** and **Oleksandr Yakovlev** for the *Data Structures and Algorithms* course at Turku University of Applied Sciences, autumn 2025.
 
 ## Licence
 
