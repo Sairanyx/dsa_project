@@ -81,3 +81,7 @@ tree.preprint()                    # 4 2 1 3 6 5 7
 ## Licence
 
 Copyright 2025-2026 Eduard Rednic and Oleksandr Yakovlev. **All rights reserved.** You are welcome to read and run the code to learn from it, but please don't copy it or hand it in as your own. See [LICENSE](LICENSE).
+
+---
+
+Part of my portfolio. More projects and my studies: [journey-to-ai-robotics](https://github.com/Sairanyx/journey-to-ai-robotics)
